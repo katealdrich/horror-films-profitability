@@ -1,4 +1,4 @@
-# Horror Film Profitability
+# Horror Films: Luck of the Draw of Carefully Crafted?
 
 A five-question analysis of 1,000 films to guide an indie studio's horror strategy, from API data collection to a normalized SQL database, SQL and pandas analysis, and an interactive Dash app.
 
