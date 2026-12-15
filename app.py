@@ -274,11 +274,11 @@ app.layout = html.Div([
         html.H1("What Makes Horror Pay Off?",
                 style={"margin": "0", "fontSize": "38px", "fontWeight": "600", "color": "white"}),
         html.P("An analysis of 1,000 popular films on TMDB (500 horror, 500 from other genres), looking at "
-               "directors, audience engagement, ratings, release timing and competition.",
-               style={"color": "#d6deeb", "fontSize": "16px", "lineHeight": "1.6",
-                      "marginBottom": "0", "maxWidth": "720px"}),
-    ], style={"backgroundColor": BLUE, "padding": "40px 32px", "borderRadius": "12px",
-              "marginBottom": "28px"}),
+       "directors, audience engagement, ratings, release timing and competition. "
+       "This app uses a data pull from December 15, 2026; figures differ from our Medium article, "
+       "which used an earlier pull, since TMDB's popularity rankings change over time.",
+       style={"color": "#d6deeb", "fontSize": "16px", "lineHeight": "1.6",
+              "marginBottom": "0", "maxWidth": "720px"}),
 
     section(1, headline_q1,
             "We grouped horror directors by how many horror films they have in our data: one (first-time) "
