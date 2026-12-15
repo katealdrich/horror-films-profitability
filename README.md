@@ -20,10 +20,10 @@ Horror is known for low budgets and big returns, but what actually drives that? 
 
 ## Key Findings
 
-- **Horror stretches every dollar further.** Horror earned [3,482] audience votes per $1M of budget, [second of 13] genres and about [20×] more than action films.
-- **Horror doesn't need top ratings to pay off.** Medium-rated horror (5.5–7.0) returned an average of [81×] its budget, far more than top-rated films in other genres ([7.5×]).
-- **Longer horror films rate higher.** Average ratings rose with runtime, from [6.3] for films under 90 minutes to [6.8] for films over 110 minutes, likely because longer films are often prestige "elevated horror."
-- **Crowded months cut box office.** Horror films facing 3 or more same-month horror competitors averaged [$84M], about [15%] less than films with little or no competition ([$98M]).
+- **Horror stretches every dollar further.** Horror earned 2,692 audience votes per $1M of budget, second of 13 genres and about 15x more than action films.
+- **Horror doesn't need top ratings to pay off.** Medium-rated horror (5.5–7.0) returned an average of 81× its budget, far more than top-rated films in other genres 7.5×.
+- **Longer horror films rate higher.** Average ratings rose with runtime, from 6.3 for films under 90 minutes to [6.8] for films over 110 minutes, likely because longer films are often prestige "elevated horror."
+- **Crowded months cut box office.** Horror films facing 3 or more same-month horror competitors averaged [$84M], about [15%] less than films with little or no competition $98M.
 
 See the [Medium article](https://medium.com/@jwbaudo/horror-movies-luck-of-the-draw-or-carefully-crafted-c7475f6f3b9a) for the full story and the recommended studio decisions for each finding.
 
